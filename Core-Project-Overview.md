@@ -27,13 +27,7 @@ For each deltaretrovirus species, we have created a 'master' reference sequence,
 - **Primate T-lymphotrophic virus type 4**: (**[EF488483](https://www.ncbi.nlm.nih.gov/nuccore/EF488483)**)
 - **Bovine leukemia virus**: (**[K02120](https://www.ncbi.nlm.nih.gov/nuccore/K02120)**)
 
-
-*****
-*****
-
-### **Deltaretrovirus genome features**
-
-*****
+## Deltaretrovirus genome features
 
 Deltaretroviruses have enveloped, spherical virions and a small, circular DNA genome ~3 kilobases (Kb) in length. The genome is characterised by a highly streamlined organization incorporating extensive gene overlap - the open reading frame (ORF) encoding the viral polymerase (P) protein occupies most of the genome and typically overlaps at least one of the ORFs encoding the core (C), and surface (S) proteins.
 
