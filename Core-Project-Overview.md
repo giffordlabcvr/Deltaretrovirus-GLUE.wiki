@@ -8,7 +8,7 @@ We have incorporated all published deltaretrovirus sequence data into this resou
 
 **Please note**: links to files on GitHub are mainly designed to indicate where these files are located within the repository. To investigate files (e.g. tree files) in the appropriate software context we recommend **[downloading the entire repository](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/zipball/master)** and browsing locally.
 
-![Deltaretrovirus host species](../assets/images/deltaretrovirus-header2.jpg)
+![Deltaretrovirus host species](.images/deltaretrovirus-header2.jpg)
 
 > Some of the mammalian species known to harbour deltaretrovirus infections. Left to right:  
 > (i) [guenons](https://www.neprimateconservancy.org/guenons.html);  
