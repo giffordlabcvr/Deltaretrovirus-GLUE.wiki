@@ -10,11 +10,7 @@ We have incorporated all published deltaretrovirus sequence data into this resou
 
 > Some of the mammalian species known to harbour deltaretrovirus infections. Left to right: (i) [guenons](https://www.neprimateconservancy.org/guenons.html); (ii) [geladas](https://www.neprimateconservancy.org/gelada.html); (iii) [orang utan](https://doi.org/10.1111/j.1349-7006.1997.tb00293.x); (iv) [cattle](https://www.sciencedirect.com/topics/veterinary-science-and-veterinary-medicine/bovine-leukemia-virus).
 
-## Deltaretrovirus genome features
 
-Deltaretroviruses have enveloped, spherical virions and a small, circular DNA genome ~3 kilobases (Kb) in length. The genome is characterised by a highly streamlined organization incorporating extensive gene overlap - the open reading frame (ORF) encoding the viral polymerase (P) protein occupies most of the genome and typically overlaps at least one of the ORFs encoding the core (C), and surface (S) proteins.
-
-We defined a **[standard set of genome features](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/blob/master/glue/build/core/deltaFeatures.glue)** for deltaretroviruses and mapped the locations of these genome features onto our chosen reference sequences (**[see here](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/blob/master/glue/build/core/deltaMasterReferences.glue)**).
 
 ## Phylogenetic trees
 
