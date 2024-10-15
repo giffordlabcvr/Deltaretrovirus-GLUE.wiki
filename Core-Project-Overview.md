@@ -10,20 +10,6 @@ We have incorporated all published deltaretrovirus sequence data into this resou
 
 > Some of the mammalian species known to harbour deltaretrovirus infections. Left to right: (i) [guenons](https://www.neprimateconservancy.org/guenons.html); (ii) [geladas](https://www.neprimateconservancy.org/gelada.html); (iii) [orang utan](https://doi.org/10.1111/j.1349-7006.1997.tb00293.x); (iv) [cattle](https://www.sciencedirect.com/topics/veterinary-science-and-veterinary-medicine/bovine-leukemia-virus).
 
-
-
-## Deltaretrovirus reference sequences
-
-Deltaretrovirus-GLUE contains GLUE **[reference sequences](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/blob/master/glue/build/core/deltaMasterReferences.glue)** for all known deltaretrovirus species. Reference sequences are linked to auxiliary data in **[tabular format](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/blob/master/tabular/core/deltaretrovirus-reference-data.tsv)**.
-
-For each deltaretrovirus species, we have created a 'master' reference sequence, as follows:
-
-- **Primate T-lymphotrophic virus type 1**: (**[J02029](https://www.ncbi.nlm.nih.gov/nuccore/J02029)**)
-- **Primate T-lymphotrophic virus type 2**: (**[M10060](https://www.ncbi.nlm.nih.gov/nuccore/M10060)**)
-- **Primate T-lymphotrophic virus type 3**: (**[DQ093792](https://www.ncbi.nlm.nih.gov/nuccore/DQ093792)**)
-- **Primate T-lymphotrophic virus type 4**: (**[EF488483](https://www.ncbi.nlm.nih.gov/nuccore/EF488483)**)
-- **Bovine leukemia virus**: (**[K02120](https://www.ncbi.nlm.nih.gov/nuccore/K02120)**)
-
 ## Deltaretrovirus genome features
 
 Deltaretroviruses have enveloped, spherical virions and a small, circular DNA genome ~3 kilobases (Kb) in length. The genome is characterised by a highly streamlined organization incorporating extensive gene overlap - the open reading frame (ORF) encoding the viral polymerase (P) protein occupies most of the genome and typically overlaps at least one of the ORFs encoding the core (C), and surface (S) proteins.
