@@ -1,4 +1,4 @@
-### Endogenous Deltaretrovirus (ERV) Data
+## Endogenous Deltaretrovirus (ERV) Data
 
 **Endogenous retroviruses (ERVs)** are retrovirus-derived DNA sequences that are commonly found in vertebrate genomes. ERV sequences are thought to have originated via ancient ‘germline incorporation’ events in which retroviruses infected germline cells, generating retroviral proviruses that were subsequently inherited as novel host alleles.
 
@@ -10,21 +10,13 @@
 
 ERVs comprise a unique source of information about the long-term evolution of exogenous retroviruses. ERVs derived from deltaretroviruses are extremely scarce, but a few have been identified. Information about these deltaretroviral ERVs is collated in **Deltaretrovirus-GLUE**.
 
-*****
-
-### **Relevance to molecular biological studies of deltaretroviruses**
-
-*****
+## Relevance to molecular biological studies of deltaretroviruses
 
 Endogenous viral sequences can inform our understanding of contemporary viruses in a wide variety of ways. Perhaps most importantly, ERVs allow calibration of the long-term evolutionary history of virus groups, which greatly influences how we understand their biology.
 
 Importantly, once time calibrations have been established, a far richer range of comparative genomic studies can be performed. By examining variation in the light of a known evolutionary history, these studies can provide invaluable insights into the biological mechanisms through which viruses replicate and spread.
 
-*****
-
-### **The ERV component of Deltaretrovirus-GLUE**
-
-*****
+### The ERV component of Deltaretrovirus-GLUE
 
 Currently, the distribution and diversity of deltaretrovirus-related sequences in animal genomes remains incompletely characterized. Progress in characterizing these elements has been hampered by the challenges encountered attempting to analyze their fragmentary and degenerated sequences. **Deltaretrovirus-GLUE** aims to address these issues.
 
@@ -32,15 +24,11 @@ We have incorporated into this project a set of principles for organizing the de
 
 This website provides background information about the ERV component of **Deltaretrovirus-GLUE**, and direct links to specific data items.
 
-*****
-
-### **Nomenclature for ERVs**
-
-*****
+### Nomenclature for ERVs
 
 We have applied a systematic approach to naming ERVs, following a convention developed for **[endogenous retroviruses](https://retrovirology.biomedcentral.com/articles/10.1186/s12977-018-0442-1)**. Each element was assigned a unique identifier (ID) constructed from a defined set of components.
 
-![ERV Nomenclature](../assets/images/nomenclature-delta.jpg)
+![ERV Nomenclature](./images/nomenclature-delta.jpg)
 
 The first component is the classifier ‘ERV’ (endogenous retrovirus).
 
