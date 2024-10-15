@@ -16,7 +16,7 @@ Endogenous viral sequences can inform our understanding of contemporary viruses 
 
 Importantly, once time calibrations have been established, a far richer range of comparative genomic studies can be performed. By examining variation in the light of a known evolutionary history, these studies can provide invaluable insights into the biological mechanisms through which viruses replicate and spread.
 
-### The ERV component of Deltaretrovirus-GLUE
+## The ERV component of Deltaretrovirus-GLUE
 
 Currently, the distribution and diversity of deltaretrovirus-related sequences in animal genomes remains incompletely characterized. Progress in characterizing these elements has been hampered by the challenges encountered attempting to analyze their fragmentary and degenerated sequences. **Deltaretrovirus-GLUE** aims to address these issues.
 
