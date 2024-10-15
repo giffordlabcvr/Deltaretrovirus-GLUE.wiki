@@ -1,6 +1,6 @@
 ## Overview & Installation
 
-1. **[User Guide Home](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki)**
+1. **[Home](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki)**
 2. **[[Background]]**
 3. **[[Requirements]]**
 4. **[[Installation]]**
