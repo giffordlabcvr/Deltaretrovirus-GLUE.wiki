@@ -2,7 +2,7 @@ Welcome to the **[Deltaretrovirus-GLUE](https://github.com/giffordlabcvr/Deltare
 
 ## Project Overview
 
-**Deltaretrovirus-GLUE** is a specialized resource designed to support comparative genomic and evolutionary analysis of deltaretroviruses, developed using the [GLUE](http://glue-tools.cvr.gla.ac.uk/) framework. Deltaretroviruses are complex retroviruses that cause chronic diseases in humans and animals, with HIV being the most well-known example. Their high variability and ability to evade the immune system make them particularly challenging to manage and treat.
+**Deltaretrovirus-GLUE** is a specialized resource designed to support comparative genomic and evolutionary analysis of deltaretroviruses, developed using the [GLUE](http://glue-tools.cvr.gla.ac.uk/) framework. 
 
 This resource leverages the GLUE software framework, providing an efficient, standardized platform for analyzing viral genomes. By integrating sequences, annotations, and relational data into a comprehensive, extensible system, Deltaretrovirus-GLUE facilitates advanced computational analysis, reducing the need for manual data handling and enabling researchers to focus on scientific discovery.
 
