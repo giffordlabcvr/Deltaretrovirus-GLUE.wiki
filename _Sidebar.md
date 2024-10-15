@@ -24,7 +24,7 @@
 ## Paleovirus Project
 
 1. **[Background](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Lentivirus-GLUE-ERV-Project-Background)**
-2. **[Schema Extensions](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Paleovirus-Schema-Extensions)**
+2. **[Schema Extensions](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/ERV-Project-Schema-Extensions)**
 2. **[Sequences](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Paleovirus-Sequences)**
 3. **[Genome Features](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Paleovirus-Genome-Features)**
 4. **[Reference Sequences](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Paleovirus-Reference-Sequences)**
