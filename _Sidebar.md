@@ -26,5 +26,5 @@
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/ERV-Project-Schema-Extensions)**
 3. **[Sequences](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Paleovirus-Sequences)**
 4. **[Alignments](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Paleovirus-MSAs)**
-5. **[[Paleovirus Nomenclature]]**
+5. **[Nomenclature](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Paleovirus-Nomenclature)**
 
