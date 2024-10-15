@@ -15,7 +15,7 @@ We have incorporated all published deltaretrovirus sequence data into this resou
 
 Deltaretrovirus-GLUE extends GLUE's **[core schema](http://glue-tools.cvr.gla.ac.uk/#/coreSchema)** through the incorporation of a number of additional fields in the sequence table, and a project-specific custom table: 'isolate'. These schema extensions are defined **[here](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/blob/master/glue/build/core/deltaSchemaExtensions.glue)**. The isolate table is linked to the main 'sequence' table via the sequence ID field. It contains information pertaining to viral isolates, e.g. species sampled, date and location of sample.
 
-## **Deltaretrovirus reference sequences**
+## Deltaretrovirus reference sequences
 
 Deltaretrovirus-GLUE contains GLUE **[reference sequences](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/blob/master/glue/build/core/deltaMasterReferences.glue)** for all known deltaretrovirus species. Reference sequences are linked to auxiliary data in **[tabular format](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/blob/master/tabular/core/deltaretrovirus-reference-data.tsv)**.
 
@@ -33,11 +33,7 @@ Deltaretroviruses have enveloped, spherical virions and a small, circular DNA ge
 
 We defined a **[standard set of genome features](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/blob/master/glue/build/core/deltaFeatures.glue)** for deltaretroviruses and mapped the locations of these genome features onto our chosen reference sequences (**[see here](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/blob/master/glue/build/core/deltaMasterReferences.glue)**).
 
-*****
-
-### **Phylogenetic trees**
-
-*****
+## Phylogenetic trees
 
 We used GLUE to implement an automated process for deriving midpoint rooted, annotated trees from the alignments included in our project.
 
@@ -52,11 +48,7 @@ All trees are associated with **annotation files**, so that sequence-related inf
 
 Note: some deltaretrovirus species have an insufficient number of published sequences for phylogeny reconstruction, once filters have been applied.
 
-*****
-
-### **Related Publications**
-
-*****
+### Related Publications
 
 Singer JB, Thomson EC, McLauchlan J, Hughes J, and RJ Gifford  
 **(2018)**  
@@ -67,3 +59,5 @@ Zhu H, Dennis T, Hughes J, and RJ Gifford
 **(2018)**  
 Database-integrated genome screening (DIGS): exploring genomes heuristically using sequence similarity search tools and a relational database.  
 **[preprint](https://www.biorxiv.org/content/early/2018/04/25/246835)**  
+
+*****
