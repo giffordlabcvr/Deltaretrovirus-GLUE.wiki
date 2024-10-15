@@ -14,6 +14,7 @@
 4. **[[Sequence Data]]**
 5. **[[Reference Sequences]]**
 6. **[[Multiple Sequence Alignments]]**
+7. **[[Phylogenies]]**
 
 ## Virus Extension Projects
 
