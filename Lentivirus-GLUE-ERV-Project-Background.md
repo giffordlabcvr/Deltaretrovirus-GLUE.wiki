@@ -1,13 +1,12 @@
-### **Endogenous deltaretrovirus (ERV) data**
+### Endogenous Deltaretrovirus (ERV) Data
 
 **Endogenous retroviruses (ERVs)** are retrovirus-derived DNA sequences that are commonly found in vertebrate genomes. ERV sequences are thought to have originated via ancient ‘germline incorporation’ events in which retroviruses infected germline cells, generating retroviral proviruses that were subsequently inherited as novel host alleles.
 
 **Please note**: links to files on GitHub are mainly designed to indicate where these files are located within the repository. To investigate files (e.g. tree files) in the appropriate software context we recommend **[downloading the entire repository](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/zipball/master)** and browsing locally.
 
-![Species with endogenous deltaretrovirus](../assets/images/paleovirus-header.jpg)
+![Species with endogenous deltaretrovirus](./images/paleovirus-header.jpg)
 
-> **Species that have deltaretrovirus-derived ERVs in their genomes**, left to right:  
-> *Rhinolophus bats*; *Anoura* bats; *Miniopterus* bats; the Indus River dolphin (*Platanista minor*).
+> **Species that have deltaretrovirus-derived ERVs in their genomes**, left to right: *Rhinolophus bats*; *Anoura* bats; *Miniopterus* bats; the Indus River dolphin (*Platanista minor*).
 
 ERVs comprise a unique source of information about the long-term evolution of exogenous retroviruses. ERVs derived from deltaretroviruses are extremely scarce, but a few have been identified. Information about these deltaretroviral ERVs is collated in **Deltaretrovirus-GLUE**.
 
