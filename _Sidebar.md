@@ -17,8 +17,8 @@
 
 ## Virus Extension Projects
 
-1. **[[Primate deltaretrovirus]]**
-2. **[[Ruminant deltaretrovirus]]**
+1. **[Primate](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Primate-Deltaretroviruses)**
+2. **[Ruminant](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Ruminant-Deltaretroviruses)**
 
 ## Paleovirus Project
 
