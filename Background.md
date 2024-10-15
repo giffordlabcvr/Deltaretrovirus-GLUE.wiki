@@ -6,7 +6,7 @@
 
 Like all retroviruses, deltaretroviruses cause common, persistent infections. Infection is frequently asymptomatic, but can lead to inflammatory and malignant disease over the longer term.
 
-![Deltaretrovirus host species](./website/assets/images/deltaretrovirus-header.jpg)
+![Deltaretrovirus host species](./images/deltaretrovirus-header.jpg)
 
 > **Deltaretroviruses and their hosts**. Left to right: (i) mandrills, (ii) colobus monkeys, and (iii) chimpanzees are among the many species of African primate infected with deltaretroviruses. Human populations are also infected, and have been for millennia – deltaretroviral proviruses have been recovered from mummified remains in the Andes (iv), showing that deltaretroviruses were present in human populations that reached South America.
 
