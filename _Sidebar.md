@@ -4,7 +4,7 @@
 2. **[[Background]]**
 3. **[[Requirements]]**
 4. **[[Installation]]**
-5. **[[Usage]]**
+5. **[Usage](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Usage-Overview)**
 
 ## Core Project
 
