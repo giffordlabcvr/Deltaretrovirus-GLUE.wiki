@@ -1,6 +1,4 @@
-### **Background/Description**
-
-*****
+## Background/Description
 
 **Deltaretroviruses** ([genus *Deltaretrovirus*](https://viralzone.expasy.org/91)) are a highly unusual genus of retroviruses ([family *Retroviridae*](https://viralzone.expasy.org/71)) that have only been identified in a restricted subset of mammalian species. They include the primate T-cell lymphotropic viruses (**PTLVs**) that infect apes (including humans) and Old World monkeys, and bovine leukemia virus (**BLV**) which infects cattle.
 
@@ -22,11 +20,7 @@ This is **Deltaretrovirus-GLUE**, a GLUE project supporting comparative genomic 
 
 - As a source of systematically organised information about **[endogenous retroviruses (ERVs) derived from deltaretroviruses](./website/html/paleoviruses.html)**.
 
-*****
-
-### **What is a GLUE project?**
-
-*****
+## **What is a GLUE project?**
 
 [**GLUE**](http://glue-tools.cvr.gla.ac.uk/) is an open, integrated software toolkit that provides functionality for storage and interpretation of sequence data.
 
@@ -46,11 +40,8 @@ Some examples of **'sequence-based resources'** built for viruses using GLUE inc
 
 - [**HCV-GLUE**](http://hcv-glue.cvr.gla.ac.uk/): This GLUE resource aims to support analysis of drug resistance and vaccine escape in hepatitis C virus (HCV). A database of HCV sequences and metadata from NCBI, updated daily and arranged into clades (genotypes, subtypes). As well as pre-built multiple-sequence alignments of NCBI sequences, it includes an analysis tool providing genotyping, drug resistance analysis, and visualization of submitted FASTA sequences.
 
-*****
+### What does building the Deltaretrovirus-GLUE project offer?
 
-### **What does building the Deltaretrovirus-GLUE project offer?**
-
-*****
 
 Deltaretrovirus-GLUE offers a number of advantages for performing comparative sequence analysis of deltaretroviruses:
 
@@ -66,11 +57,8 @@ Deltaretrovirus-GLUE offers a number of advantages for performing comparative se
 
 6. **Alignment trees**: GLUE allows linking of alignments constructed at distinct taxonomic levels via an **alignment tree** data structure. In the alignment tree, each alignment is constrained to a standard reference sequence, linking all multiple sequence alignments via a standardized coordinate system.
 
-*****
 
-### **Installing Deltaretrovirus-GLUE**
-
-*****
+## Installing Deltaretrovirus-GLUE
 
 On computers with [GLUE installed](http://glue-tools.cvr.gla.ac.uk/#/installation), the **Deltaretrovirus-GLUE** project can be instantiated by navigating to the project folder, initiating GLUE, and issuing the following command in the GLUE shell:
 
