@@ -11,10 +11,9 @@
 1. **[Overview](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Core-Project-Overview)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Core-Project-Extensions)**
 3. **[[Genome Features]]**
-4. **[[Sequence Data]]**
-5. **[[Reference Sequences]]**
-6. **[[Multiple Sequence Alignments]]**
-7. **[[Phylogenies]]**
+4. **[[Reference Sequences]]**
+5. **[[Multiple Sequence Alignments]]**
+6. **[[Phylogenies]]**
 
 ## Virus Extension Projects
 
