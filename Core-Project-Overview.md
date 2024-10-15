@@ -11,9 +11,6 @@ We have incorporated all published deltaretrovirus sequence data into this resou
 > Some of the mammalian species known to harbour deltaretrovirus infections. Left to right: (i) [guenons](https://www.neprimateconservancy.org/guenons.html); (ii) [geladas](https://www.neprimateconservancy.org/gelada.html); (iii) [orang utan](https://doi.org/10.1111/j.1349-7006.1997.tb00293.x); (iv) [cattle](https://www.sciencedirect.com/topics/veterinary-science-and-veterinary-medicine/bovine-leukemia-virus).
 
 
-## Project-specific schema extensions
-
-Deltaretrovirus-GLUE extends GLUE's **[core schema](http://glue-tools.cvr.gla.ac.uk/#/coreSchema)** through the incorporation of a number of additional fields in the sequence table, and a project-specific custom table: 'isolate'. These schema extensions are defined **[here](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/blob/master/glue/build/core/deltaSchemaExtensions.glue)**. The isolate table is linked to the main 'sequence' table via the sequence ID field. It contains information pertaining to viral isolates, e.g. species sampled, date and location of sample.
 
 ## Deltaretrovirus reference sequences
 
