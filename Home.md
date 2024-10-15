@@ -2,6 +2,8 @@ Welcome to the **[Deltaretrovirus-GLUE](https://github.com/giffordlabcvr/Deltare
 
 ## Project Overview
 
+Deltaretroviruses are a group of retroviruses that primarily infect mammals, including humans. They are characterized by their ability to establish lifelong infections, often leading to severe diseases such as leukemia and lymphoma. Notable deltaretroviruses include Human T-lymphotropic virus type 1 (HTLV-1), which causes adult T-cell leukemia/lymphoma (ATLL), and Bovine Leukemia Virus (BLV), which induces leukemia in cattle.
+
 **Deltaretrovirus-GLUE** is a specialized resource designed to support comparative genomic and evolutionary analysis of deltaretroviruses, developed using the [GLUE](http://glue-tools.cvr.gla.ac.uk/) framework. 
 
 This resource leverages the GLUE software framework, providing an efficient, standardized platform for analyzing viral genomes. By integrating sequences, annotations, and relational data into a comprehensive, extensible system, Deltaretrovirus-GLUE facilitates advanced computational analysis, reducing the need for manual data handling and enabling researchers to focus on scientific discovery.
