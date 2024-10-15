@@ -10,11 +10,7 @@ We have incorporated all published deltaretrovirus sequence data into this resou
 
 ![Deltaretrovirus host species](./images/deltaretrovirus-header2.jpg)
 
-> Some of the mammalian species known to harbour deltaretrovirus infections. Left to right:  
-> (i) [guenons](https://www.neprimateconservancy.org/guenons.html);  
-> (ii) [geladas](https://www.neprimateconservancy.org/gelada.html);  
-> (iii) [orang utan](https://doi.org/10.1111/j.1349-7006.1997.tb00293.x);  
-> (iv) [cattle](https://www.sciencedirect.com/topics/veterinary-science-and-veterinary-medicine/bovine-leukemia-virus).
+> Some of the mammalian species known to harbour deltaretrovirus infections. Left to right: (i) [guenons](https://www.neprimateconservancy.org/guenons.html); (ii) [geladas](https://www.neprimateconservancy.org/gelada.html); (iii) [orang utan](https://doi.org/10.1111/j.1349-7006.1997.tb00293.x); (iv) [cattle](https://www.sciencedirect.com/topics/veterinary-science-and-veterinary-medicine/bovine-leukemia-virus).
 
 *****
 
