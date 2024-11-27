@@ -14,7 +14,7 @@ We have incorporated all published deltaretrovirus sequence data into this resou
 
 *****
 
-## Deltaretrovirus genome features
+## Deltaretrovirus Genome Features
 
 Deltaretroviruses have enveloped, spherical virions and a small, circular DNA genome ~3 kilobases (Kb) in length. The genome is characterised by a highly streamlined organization incorporating extensive gene overlap - the open reading frame (ORF) encoding the viral polymerase (P) protein occupies most of the genome and typically overlaps at least one of the ORFs encoding the core (C), and surface (S) proteins.
 
