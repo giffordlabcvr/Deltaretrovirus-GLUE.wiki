@@ -16,11 +16,8 @@
 4. **[[Reference Sequences]]**
 5. **[[Alignments]]**
 6. **[[Phylogenies]]**
-
-## Virus Extension Projects
-
-1. **[Primate](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Primate-Deltaretroviruses)**
-2. **[Ruminant](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Ruminant-Deltaretroviruses)**
+7. **[Primate Extension](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Primate-Deltaretroviruses)**
+8. **[Ruminant Extension](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Ruminant-Deltaretroviruses)**
 
 ## Paleovirus Project
 
