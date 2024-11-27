@@ -10,12 +10,10 @@
 
 ## Core Project
 
-1. **[Overview](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Core-Project-Overview)**
-2. **[Schema Extensions](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Core-Project-Extensions)**
-3. **[[Project Data]]**
-6. **[[Phylogenies]]**
-7. **[Primate Extension](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Primate-Deltaretroviruses)**
-8. **[Ruminant Extension](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Ruminant-Deltaretroviruses)**
+1. **[Schema Extensions](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Core-Project-Extensions)**
+2. **[[Project Data]]**
+3. **[Primate Extension](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Primate-Deltaretroviruses)**
+4. **[Ruminant Extension](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Ruminant-Deltaretroviruses)**
 
 ## Paleovirus Project
 
