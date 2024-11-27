@@ -21,6 +21,8 @@
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/ERV-Project-Schema-Extensions)**
 3. **[[ERV Project Data]]**
 
+* * * * *
+
 # The GLUE Framework
 
 ## User Guide
