@@ -5,8 +5,9 @@
 1. **[Home](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki)**
 2. **[[Background]]**
 3. **[[Requirements]]**
-4. **[[Installation]]**
-5. **[Usage](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Usage-Overview)**
+4. **[[Docker Installation]]**
+5. **[[Native Installation]]**
+6. **[Usage](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki/Usage-Overview)**
 
 ## Core Project
 
