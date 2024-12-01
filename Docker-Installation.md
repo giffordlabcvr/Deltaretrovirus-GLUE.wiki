@@ -47,7 +47,7 @@ docker exec gluetools-mysql installGlueProject.sh <project_name>
 
 Available options for `<project_name>`:
 
--   **`deltaretrovirus_glue`**: Core project, including all NCBI sequences 
+-   **`deltaretrovirus_glue`**: Core project, including all NCBI sequences, plus ERV sequences.
 
 
 * * * * *
