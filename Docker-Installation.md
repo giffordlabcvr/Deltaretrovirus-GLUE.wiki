@@ -86,11 +86,11 @@ You should see the deltaretrovirus project when you tell the console to list pro
 ```
 Mode path: /
 GLUE> list project 
-+============+=================================+
-|    name    |           description           |
-+============+=================================+
++=================+======================================+
+|      name       |             description              |
++=================+======================================+
 | deltaretrovirus | A GLUE project for deltaretroviruses |
-+============+=================================+
++=================+======================================+
 Projects found: 1
 Mode path: /
 ```
