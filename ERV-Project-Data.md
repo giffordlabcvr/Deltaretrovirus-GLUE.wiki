@@ -1,4 +1,8 @@
-## Nomenclature for ERVs
+## ERV sequences 
+
+Deltaretrovirus ERV sequences in FASTA format can be found **[here](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/tree/master/sources/fasta-refseqs-erv)**.
+
+## ERV Nomenclature
 
 We have applied a systematic approach to naming ERVs, following a convention developed for **[endogenous retroviruses](https://retrovirology.biomedcentral.com/articles/10.1186/s12977-018-0442-1)**. Each element was assigned a unique identifier (ID) constructed from a defined set of components.
 
